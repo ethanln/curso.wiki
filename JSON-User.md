@@ -3,7 +3,7 @@
 
 <p>{</p>
 	<p>users : [</p>
-		<p>{
+		<p>{</p>
 			<p>_id : string,</p>
 			<p>name: string,</p>
 			<p>username: string,</p>
