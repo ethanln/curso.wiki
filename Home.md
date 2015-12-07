@@ -1,1 +1,1 @@
-# Welcome
+<center> # Curso Wiki </center>
