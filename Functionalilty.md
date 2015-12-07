@@ -1,2 +1,2 @@
 # Functionality:  
-<a href src="/credential">Login/register</a>
+<a href src="credential">Login/register</a>
