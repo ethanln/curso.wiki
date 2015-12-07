@@ -1,1 +1,1 @@
-<center> # Curso Wiki </center>
+<center> <h1> Curso Wiki </h1> </center>
