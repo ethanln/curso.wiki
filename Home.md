@@ -1,6 +1,7 @@
 <center> <h1> Curso Wiki </h1> </center>
 * About
     * [Purpose](https://github.com/ethanln/curso/wiki/Purpose)
+    * [Future Work](https://github.com/ethanln/curso/wiki/Future-Work)
 * Functionality
     * [Login/Register](https://github.com/ethanln/curso/wiki/LoginRegister)
     * [Search Course](https://github.com/ethanln/curso/wiki/SearchCourse)
