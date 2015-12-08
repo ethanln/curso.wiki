@@ -4,3 +4,9 @@
 
 ### Search Form
 ![](https://github.com/ethanln/curso/blob/master/WebApp/wiki/images/Search_.jpg?raw=true)
+
+### Search Results
+![](https://github.com/ethanln/curso/blob/master/WebApp/wiki/images/CourseResult_.jpg?raw=true)
+
+### Review Results
+![](https://github.com/ethanln/curso/blob/master/WebApp/wiki/images/ReviewResult_.jpg?raw=true)
