@@ -11,4 +11,6 @@
 
 * <p>Provide a password recovery option where email services will be used to help users recover their password.</p>
 
+* <p>When users finish writing a review for a course, users should be redirected to the course for which they wrote the review.</p>
+
 * <p>Lastly, the user interface would be adjusted to provide slide shows, videos, UI animations, and help information for users.</p>
