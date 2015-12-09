@@ -13,4 +13,6 @@
 
 * <p>When users finish writing a review for a course, users should be redirected to the course for which they wrote the review.</p>
 
+* <p>Provide a mobile version of the app; make it more UI friendly on mobile devices.</p>
+
 * <p>Lastly, the user interface would be adjusted to provide slide shows, videos, UI animations, and help information for users.</p>
